@@ -50,8 +50,8 @@ async function init() {
 
   if (!webgpuOK) {
     notice.textContent =
-      'Trình duyệt này chưa hỗ trợ WebGPU nên chỉ phát được Video v7. ' +
-      'Mở trang bằng Chrome hoặc Edge mới nhất trên máy có GPU để xem chế độ WebGPU Live.';
+      'This browser does not support WebGPU, so only Video v7 can be played. ' +
+      'Open this page in the latest Chrome or Edge on a GPU-equipped computer to view WebGPU Live mode.';
     notice.style.display = 'block';
     btnWebgpu.disabled = true;
   }
@@ -125,7 +125,7 @@ function toggleRecord() {
   const mimeType = ['video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm']
     .find((m) => window.MediaRecorder && MediaRecorder.isTypeSupported(m));
   if (!mimeType) {
-    notice.textContent = 'Trình duyệt này không ghi được video từ canvas (MediaRecorder không hỗ trợ).';
+    notice.textContent = 'This browser cannot record video from the canvas (MediaRecorder is not supported).';
     notice.style.display = 'block';
     return;
   }
@@ -143,12 +143,12 @@ function toggleRecord() {
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 60_000);
     recorder = null;
-    btnRecord.textContent = '● Ghi 20s';
-    notice.textContent = 'Đã tải file WebM 20 giây. Đổi sang MP4: ffmpeg -i file.webm -c:v libx264 -crf 16 file.mp4';
+    btnRecord.textContent = '● Record 20s';
+    notice.textContent = 'The 20-second WebM file has been downloaded. To convert it to MP4: ffmpeg -i file.webm -c:v libx264 -crf 16 file.mp4';
     notice.style.display = 'block';
   };
   recorder.start();
-  btnRecord.textContent = '● Đang ghi… 20s';
+  btnRecord.textContent = '● Recording… 20s';
   setTimeout(() => {
     if (recorder && recorder.state !== 'inactive') recorder.stop();
   }, 20_000);
