@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 
-// The v7 clip lives on Trí's GitHub as a Release asset (tag `v7`):
+// The v7 clip lives on Tri's GitHub as a Release asset (tag `v7`):
 // the 28.5 MB mp4 is binary, so it cannot travel through the text-only
 // snapshot push — it is uploaded to the Release instead, and the page
 // streams it from there. Local dev (npm run dev) uses the copy in public/.
