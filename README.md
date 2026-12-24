@@ -120,6 +120,8 @@ Rach Gia, Vietnam
 
 GitHub: [@tritruongarch](https://github.com/tritruongarch)
 
+YouTube: [@AicreatorAiconcept](https://www.youtube.com/@AicreatorAiconcept)
+
 ## Professional note
 
 Neufert is a respected architectural reference and AI can be a powerful assistant. Neither replaces local building regulations, site verification, engineering design, manufacturer instructions or the judgement of qualified professionals. Verify all dimensions and technical decisions for the specific project before construction.
