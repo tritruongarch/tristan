@@ -13,7 +13,7 @@ A young architect crosses a rain-lit coastal city, a luminous bridge and a monum
 
 **Narrative arc:**
 
-1. **Act I — The City Threshold (SG01–SG06):** arrival, rain, signage, the café clue and the first key image.
+1. **Act I — The City Threshold (SG01–SG06):** arrival, rain, signage, the cafe clue and the first key image.
 2. **Act II — The Bridge as Structure (SG07–SG16):** deck, cable stays, pylon, stone hands, ascent and the drawing tube.
 3. **Act III — Light and Return (SG17–SG24):** fog, sunrise, the opened drawing, descent, the quiet city and the final wide shot.
 
@@ -29,7 +29,7 @@ A young architect crosses a rain-lit coastal city, a luminous bridge and a monum
 ### Locations
 
 - **L1 — Neon station / underpass:** wet concrete, tiled wall, pink and cyan signage, shallow puddles.
-- **L2 — Rain café:** warm timber interior, large glazing, condensation, a brass key on the table.
+- **L2 — Rain cafe:** warm timber interior, large glazing, condensation, a brass key on the table.
 - **L3 — Golden Bridge:** curved pedestrian deck held by two monumental weathered stone hands; sea of cloud below.
 - **L4 — Cable-stayed bridge:** white pylon, fan of stay cables, wet deck, river and city lights.
 - **L5 — Rooftop / studio threshold:** parapet, drawing table, dawn skyline.
@@ -107,12 +107,12 @@ No segment advances to the next gate until the current gate passes. A failed gat
 - **Generation prompt:** `lateral tracking shot, architect walking beside a wet glazed-tile underpass wall washed in cyan neon, reflections sliding across the tiles, photorealistic cinematic night scene`
 - **Reject if:** tile grid warps or walking direction reverses mid-take.
 
-### SG03 · 00:40–01:00 · Café window
+### SG03 · 00:40–01:00 · Cafe window
 
-- **Visual / camera:** Through rain-streaked café glazing, Neon sits at a timber table; warm interior against the blue street. Slow arc to reveal the brass key.
+- **Visual / camera:** Through rain-streaked cafe glazing, Neon sits at a timber table; warm interior against the blue street. Slow arc to reveal the brass key.
 - **Voice-over:** "Someone had left me a key, and no address."
 - **On-screen:** The clue is a detail
-- **Audio:** Café murmur, cup on saucer, rain on glass.
+- **Audio:** Cafe murmur, cup on saucer, rain on glass.
 - **Generation prompt:** `view through rain-streaked cafe glass, young architect at a warm timber table, brass key beside a cup, amber interior light against blue neon street, slow camera arc, photorealistic`
 - **Reject if:** the key is not legible or glass reflections cover the face.
 
@@ -284,12 +284,12 @@ No segment advances to the next gate until the current gate passes. A failed gat
 - **Generation prompt:** `quiet neon street in early morning light, signs switched off, architect walking past shuttered facades with a closed umbrella, wet pavement, photorealistic`
 - **Reject if:** signs relight or street layout contradicts SG05.
 
-### SG22 · 07:00–07:20 · Café, again
+### SG22 · 07:00–07:20 · Cafe, again
 
-- **Visual / camera:** Through the café glass, Neon leaves the brass key on the timber table for the next traveller; she smiles, barely.
+- **Visual / camera:** Through the cafe glass, Neon leaves the brass key on the timber table for the next traveller; she smiles, barely.
 - **Voice-over:** "A key is only useful if you pass it on."
 - **On-screen:** Detail — the key returned
-- **Audio:** Café murmur, key set down on timber.
+- **Audio:** Cafe murmur, key set down on timber.
 - **Generation prompt:** `view through cafe glass, architect placing a brass key on a timber table in morning light, subtle smile, photorealistic`
 - **Reject if:** key duplicates or expression turns theatrical.
 
