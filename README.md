@@ -6,7 +6,7 @@
 
 **Human-led. AI-assisted. Dimension-checked.**
 
-A flagship workflow by architect **Truong Minh Tri (Trí)** for producing clear, coordinated and reviewable architectural technical drawings.
+A flagship workflow by architect **Truong Minh Tri** for producing clear, coordinated and reviewable architectural technical drawings.
 
 [**Read the full workflow →**](docs/technical-drawing-ai-neufert-workflow.md)
 
@@ -114,7 +114,7 @@ npm run build
 
 ## Author
 
-**Truong Minh Tri (Trí)**  
+**Truong Minh Tri**  
 Architect · Architectural Visualiser · Interior Designer  
 Rach Gia, Vietnam
 
@@ -141,4 +141,9 @@ Neufert is a respected architectural reference and AI can be a powerful assistan
 
 
 - [Multi-View Drawing and Neufert Section Perspective](docs/multi-view-and-neufert-section-perspective.md)
+
+
+## Language
+
+All content in this repository is written in English: documentation, user interface text, code comments, and commit messages. Proper names are written without diacritics (for example, Truong Minh Tri) so the whole repository stays in plain English text.
 
