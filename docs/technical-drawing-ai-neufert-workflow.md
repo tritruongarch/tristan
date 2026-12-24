@@ -5,7 +5,7 @@
 > **Human-led. AI-assisted. Dimension-checked.**  
 > A practical workflow for turning architectural intent into clear, coordinated and reviewable technical drawings.
 
-**Created by Truong Minh Tri (Trí)** — architect, architectural visualiser and interior designer based in Rach Gia, Vietnam.  
+**Created by Truong Minh Tri** — architect, architectural visualiser and interior designer based in Rach Gia, Vietnam.  
 GitHub: [@tritruongarch](https://github.com/tritruongarch) · Repository: [tritruongarch/tristan](https://github.com/tritruongarch/tristan)
 
 ---
