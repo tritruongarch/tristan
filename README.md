@@ -133,3 +133,10 @@ Neufert is a respected architectural reference and AI can be a powerful assistan
 **Arch Tristan — clear drawings, checked dimensions, coordinated decisions.**
 
 </div>
+
+## AI workspaces and rules
+
+- [Meta AI Space — Prompt Relay Board](docs/meta-ai-prompt-relay-board.md)
+- [Claude Optimization and Rules](docs/claude-optimization-and-rules.md)
+
+
